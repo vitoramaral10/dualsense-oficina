@@ -1,0 +1,22 @@
+# DualSense Oficina
+
+- [x] Protocolo: leitura, saida e calibracao
+- [x] Janela: analogicos, botoes, touchpad, movimento
+- [x] Vibracao, gatilhos, luz, alto-falante, fone, microfone
+- [x] Calibracao de centro e alcance, com backup, desfazer e gravar
+- [x] Testes, clippy e segunda revisao
+- [ ] Validar no controle real, pelo cabo
+- [x] 8BitDo Ultimate 2: testes e vibracao
+- [x] Luz do DualSense: funciona, confirmada no controle real
+- [x] Revisao do suporte ao 8BitDo
+- [x] 8BitDo no D-input: codigo e testes
+- [x] 8BitDo no D-input: validado no controle real
+- [x] Troca para D-input por comando: descartada, abre o modo de gravacao de firmware
+- [x] 8BitDo: recalibracao guiada
+- [x] 8BitDo: ler, gravar e fazer backup da configuracao
+- [x] 8BitDo: aba Configurar (perfis, botoes, curso, vibracao, giro, luzes, macros)
+- [x] 8BitDo: regra do udev, leitura e gravacao validadas no controle real
+- [ ] 8BitDo: validar macro e recalibracao no controle real
+- [x] DualSense: versao do firmware no cabecalho
+- [x] Xbox: testes, vibracao e firmware
+- [ ] Xbox: validar num controle real

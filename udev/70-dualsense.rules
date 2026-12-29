@@ -1,0 +1,4 @@
+# Libera o DualSense no cabo e o 8BitDo Ultimate 2 (D-input e configuracao no X-input) para o usuario da sessao grafica.
+KERNEL=="hidraw*", ATTRS{idVendor}=="054c", ATTRS{idProduct}=="0ce6", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", KERNELS=="*:2DC8:6012.*", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", KERNELS=="*:2DC8:310B.*", MODE="0660", TAG+="uaccess"

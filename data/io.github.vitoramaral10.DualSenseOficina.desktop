@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=DualSense Oficina
+Comment=Testa e calibra controles DualSense, 8BitDo Ultimate 2 e Xbox
+Comment[en]=Test and calibrate DualSense, 8BitDo Ultimate 2 and Xbox controllers
+Exec=dualsense-oficina
+Icon=io.github.vitoramaral10.DualSenseOficina
+Categories=Settings;HardwareSettings;GTK;
+Keywords=controle;gamepad;joystick;drift;DualSense;8BitDo;Xbox;
+StartupNotify=true
