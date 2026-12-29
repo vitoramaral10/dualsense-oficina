@@ -44,7 +44,24 @@ Relatos são bem-vindos nas issues, principalmente de Xbox.
 
 ## Instalar
 
-Precisa de Rust 1.92+, GTK 4.12+, libadwaita 1.6+ e, para o som, PipeWire e `pactl`. No Arch:
+### Binário pronto
+
+Para Linux x86_64 com glibc 2.39+, GTK 4.12+ e libadwaita 1.6+, como o Debian 13 ou o Arch. O som também precisa de PipeWire e `pactl`.
+
+| Distro | Dependências |
+|---|---|
+| Debian 13 | `sudo apt install make libgtk-4-1 libadwaita-1-0 librsvg2-common pulseaudio-utils` |
+| Arch | `sudo pacman -S --needed make gtk4 libadwaita libpulse` |
+
+Baixe o `.tar.gz` da [última release](https://github.com/vitoramaral10/dualsense-oficina/releases/latest) e rode na pasta do download:
+
+```bash
+tar -xzf dualsense-oficina-*-x86_64-linux.tar.gz && cd dualsense-oficina-*-x86_64-linux && make install
+```
+
+### Compilar
+
+Precisa também de Rust 1.92+. No Arch:
 
 ```bash
 sudo pacman -S --needed base-devel git rust gtk4 libadwaita libpulse
@@ -56,9 +73,13 @@ Depois:
 git clone https://github.com/vitoramaral10/dualsense-oficina.git && cd dualsense-oficina && make && make install
 ```
 
-Isso instala em `~/.local`, com ícone e entrada no menu; `make uninstall` desfaz. Para só rodar, sem instalar: `cargo run --release`.
+Para só rodar, sem instalar: `cargo run --release`.
 
-Se faltar permissão, o aplicativo mostra o comando da regra em `udev/70-dualsense.rules`. Para instalar à mão, rode na raiz do projeto e reconecte o controle:
+### Depois de instalar
+
+Os dois jeitos instalam em `~/.local`, com ícone e entrada no menu; `make uninstall`, na mesma pasta, desfaz.
+
+Se faltar permissão, o aplicativo mostra o comando da regra em `udev/70-dualsense.rules`. Para instalar à mão, rode na pasta do projeto ou do pacote baixado e reconecte o controle:
 
 ```bash
 sudo cp udev/70-dualsense.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules
